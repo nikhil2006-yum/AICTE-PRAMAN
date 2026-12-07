@@ -1,9 +1,9 @@
 # AICTE PRAMAN
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB-undefined?style=for-the-badge" alt="Frontend-React-61DAFB">
-  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6-undefined?style=for-the-badge" alt="Language-TypeScript-3178C6">
-  <img src="https://img.shields.io/badge/Status-Prototype-F0A202-undefined?style=for-the-badge" alt="Status-Prototype-F0A202">
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge" alt="Frontend-React-61DAFB">
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language-TypeScript-3178C6">
+  <img src="https://img.shields.io/badge/Status-Prototype-F0A202?style=for-the-badge" alt="Status-Prototype-F0A202">
 </p>
 
 ### AI-Powered Regulatory Application Validation & Compliance Platform
