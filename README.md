@@ -1,5 +1,11 @@
 # AICTE PRAMAN
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB-undefined?style=for-the-badge" alt="Frontend-React-61DAFB">
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6-undefined?style=for-the-badge" alt="Language-TypeScript-3178C6">
+  <img src="https://img.shields.io/badge/Status-Prototype-F0A202-undefined?style=for-the-badge" alt="Status-Prototype-F0A202">
+</p>
+
 ### AI-Powered Regulatory Application Validation & Compliance Platform
 
 AICTE PRAMAN is a regulatory workflow platform concept designed to simplify institutional application scrutiny, document verification, compliance monitoring, and approval tracking for the All India Council for Technical Education (AICTE).
